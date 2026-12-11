@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio Web — SEBASTIAN SAVIN LUNA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-50/40 text-stone-900 min-h-screen antialiased">
+  <div class="max-w-5xl mx-auto px-5 py-8 sm:py-10">
+    <!-- Encabezado -->
+    <header class="bg-white border border-stone-200 border-t-4 border-t-orange-600 rounded-2xl p-6 sm:p-7 mb-7 shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+        <span class="text-[11px] font-bold uppercase tracking-widest text-orange-700 bg-orange-100 px-2.5 py-1 rounded">
+          Evidencias Web • Submódulo 1
+        </span>
+        <span class="text-xs text-stone-500">
+          Regresa aquí con la flecha <strong class="text-stone-800">←</strong> de tu navegador
+        </span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900">
+        SEBASTIAN SAVIN LUNA
+      </h1>
+      <p class="text-sm text-stone-600 mt-1">
+        Compendio de prácticas de diseño, maquetación y programación web realizadas en clase.
+      </p>
+    </header>
+
+    <!-- Buscador -->
+    <div class="mb-6">
+      <input
+        type="text"
+        id="buscador-sebastian"
+        onkeyup="filtrarSebastian()"
+        placeholder="Buscar actividad o carpeta..."
+        class="w-full px-4 py-3 bg-white border border-stone-200 rounded-xl text-sm text-stone-800 placeholder-stone-400 focus:outline-none focus:border-orange-500 transition"
+      />
+    </div>
+
+    <!-- Cuadrícula -->
+    <section id="lista-sebastian" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- Actividad 1 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 01</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act1/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 1: Documento Base y Hojas de Estilo</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Creación de una estructura web inicial en HTML5 enlazada a un archivo CSS para definir formatos básicos.
+          </p>
+        </div>
+        <a href="act1/index.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 3 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 03</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act 3/indexx.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 3: Encabezados y Contenido Gráfico</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Acomodo de títulos superiores, elementos multimedia y bloques informativos en una página web.
+          </p>
+        </div>
+        <a href="act%203/indexx.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 4 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 04</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act 4/bendiciones.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 4: Estilo Editorial e Ilustraciones</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Presentación ordenada de párrafos e imágenes con ajustes visuales para mejorar la legibilidad.
+          </p>
+        </div>
+        <a href="act%204/bendiciones.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 5 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 05</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act 5/index1.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 5: Trazado de Secciones Web</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Distribución de zonas de contenido y jerarquía clara de etiquetas HTML en el documento.
+          </p>
+        </div>
+        <a href="act%205/index1.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 6 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 06</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act6/indexx6.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 6: Diseño Visual y Recursos Fotográficos</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Aplicación de hojas CSS externas para dar identidad visual e integrar fotografías al diseño.
+          </p>
+        </div>
+        <a href="act6/indexx6.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 7 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 07</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act7/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 7: Organización de Bloques Responsivos</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Alineación de contenedores y ajuste adaptable de la página mediante propiedades de CSS.
+          </p>
+        </div>
+        <a href="act7/index.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 8 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 08</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act8/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 8: Scripts y Revisión de Formularios</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Manipulación del DOM con JavaScript para validar campos capturados y responder al usuario.
+          </p>
+        </div>
+        <a href="act8/index.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 9 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 09</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act9/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 9: Interactividad y Eventos Web</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Manejo de acciones del usuario en pantalla y actualización dinámica de contenido visual.
+          </p>
+        </div>
+        <a href="act9/index.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Actividad 10 -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 10</span>
+            <span class="text-[11px] font-mono text-stone-4
