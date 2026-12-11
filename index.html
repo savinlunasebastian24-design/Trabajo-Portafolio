@@ -180,4 +180,44 @@
         <div>
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-extrabold text-orange-700">ACTIVIDAD 10</span>
-            <span class="text-[11px] font-mono text-stone-4
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">act10/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Actividad 10: Práctica Integradora de Cierre</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Ejercicio final del submódulo combinando marcado HTML, diseño CSS y funcionalidad en JavaScript.
+          </p>
+        </div>
+        <a href="act10/index.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+
+      <!-- Formularios -->
+      <article class="card-sebastian bg-white border border-stone-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-orange-700">FORMULARIOS</span>
+            <span class="text-[11px] font-mono text-stone-400 bg-stone-100 px-2 py-0.5 rounded">formularios/formularios.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-stone-900 mt-2">Formularios: Controles y Envío Web</h2>
+          <p class="text-sm text-stone-600 mt-1.5">
+            Construcción de formularios con campos de entrada, opciones de selección y envío de datos.
+          </p>
+        </div>
+        <a href="formularios/formularios.html" class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-orange-600 text-white text-xs font-semibold transition">
+          Ver Actividad
+        </a>
+      </article>
+    </section>
+  </div>
+
+  <script>
+    function filtrarSebastian() {
+      const q = document.getElementById('buscador-sebastian').value.toLowerCase();
+      document.querySelectorAll('.card-sebastian').forEach(card => {
+        card.style.display = card.innerText.toLowerCase().includes(q) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
